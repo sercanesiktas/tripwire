@@ -1,0 +1,26 @@
+{
+  "name": "tripwire",
+  "version": "0.1.0",
+  "description": "Bilinen gizli anahtar biçimlerini (AWS, GitHub, Slack, Stripe, Google, özel anahtar) ve yüksek entropili şüpheli değerleri bir proje klasöründe arayan komut satırı aracı",
+  "type": "module",
+  "bin": {
+    "tripwire": "bin/tripwire.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "tripwire": "node bin/tripwire.js"
+  },
+  "keywords": ["security", "secrets", "cli", "git", "credentials"],
+  "author": "Sercan Eşiktaş",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sercanesiktas/tripwire.git"
+  },
+  "homepage": "https://github.com/sercanesiktas/tripwire#readme",
+  "bugs": {
+    "url": "https://github.com/sercanesiktas/tripwire/issues"
+  },
+  "files": ["bin", "src", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" }
+}
